@@ -1,3 +1,8 @@
-from .cli import main
+"""支持 ``python -m gitdash`` 直接运行。"""
 
-raise SystemExit(main())
+import sys
+
+from gitdash.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())
